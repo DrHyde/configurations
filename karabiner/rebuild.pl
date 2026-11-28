@@ -111,6 +111,10 @@ compose ⎄
 endash –
 emdash —
 infinity ∞
+money 💷
+syringe 💉
+drugs 💊
+pill 💊
 END_OF_MAPPINGS
 
 # cope with lazy multi-char mappings like 'GBP £'
