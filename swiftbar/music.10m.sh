@@ -121,7 +121,7 @@ if [ -n "$PLAYLIST_NAME" ]; then
 EOF
 fi
 
-echo "🎶 Music"
+echo "🔀 Music"
 echo "---"
 
 osascript -e 'tell application "Music" to get name of playlists' 2>/dev/null | tr ',' '\n' | sed 's/^[[:space:]]*//;s/[[:space:]]*$//' | grep -vE '^(Library|Music|Internet Songs|Temporary Shuffle)?$' | while read -r playlist; do
