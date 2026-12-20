@@ -141,6 +141,7 @@ function install {
     install_symlink $HOME/bin/ffconcat               $CHECKOUT_DIR/../perlscripts/ffconcat
     install_symlink $HOME/bin/ffduration             $CHECKOUT_DIR/../shellscripts/ffduration
     install_symlink $HOME/bin/ffinfo                 $CHECKOUT_DIR/../shellscripts/ffinfo
+    install_symlink $HOME/bin/ffreencode             $CHECKOUT_DIR/../shellscripts/ffreencode
     install_symlink $HOME/bin/ffres                  $CHECKOUT_DIR/../shellscripts/ffres
     install_symlink $HOME/bin/ffsetres               $CHECKOUT_DIR/../shellscripts/ffsetres
     install_symlink $HOME/bin/ffsubs                 $CHECKOUT_DIR/../shellscripts/ffsubs
