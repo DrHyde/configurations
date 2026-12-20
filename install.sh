@@ -137,6 +137,7 @@ function install {
     install_symlink $HOME/bin/beedog                 $CHECKOUT_DIR/../shellscripts/beedog
     install_symlink $HOME/bin/check-encoding         $CHECKOUT_DIR/../shellscripts/check-encoding
     install_symlink $HOME/bin/duckpond.command       $CHECKOUT_DIR/../shellscripts/duckpond.command
+    install_symlink $HOME/bin/ffbitrate              $CHECKOUT_DIR/../shellscripts/ffbitrate
     install_symlink $HOME/bin/ffconcat               $CHECKOUT_DIR/../perlscripts/ffconcat
     install_symlink $HOME/bin/ffduration             $CHECKOUT_DIR/../shellscripts/ffduration
     install_symlink $HOME/bin/ffinfo                 $CHECKOUT_DIR/../shellscripts/ffinfo
